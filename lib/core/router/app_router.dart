@@ -1,0 +1,28 @@
+import 'package:go_router/go_router.dart';
+
+import 'package:tp06_dap_szwarcer_5lc/screens/login_screen.dart';
+import 'package:tp06_dap_szwarcer_5lc/screens/list_screen.dart';
+
+final appRouter = GoRouter(
+
+  initialLocation: '/login',
+
+  routes: [
+
+    GoRoute(
+      path: '/login',
+      builder: (context, state) {
+        return const LoginScreen();
+      },
+    ),
+
+    GoRoute(
+      path: '/list',
+      builder: (context, state) {
+        return const ListScreen();
+      },
+    ),
+
+  ],
+
+);
