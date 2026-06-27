@@ -18,10 +18,10 @@ class _ListScreenState extends State<ListScreen> {
       nombre: "Messi",
       nombreCompleto: "Lionel Andrés Messi",
       dorsal: 10,
-      posicion: "Delantero",
+      posicion: "Extremo Derecho",
       edad: 39,
       club: "Inter Miami",
-      imagen: "assets/messi.jpg",
+      imagen: "assets/messi.webp",
     ),
 
     Jugador(
@@ -31,7 +31,7 @@ class _ListScreenState extends State<ListScreen> {
       posicion: "Arquero",
       edad: 33,
       club: "Aston Villa",
-      imagen: "assets/dibu.jpg",
+      imagen: "assets/dibu.webp",
     ),
 
     Jugador(
@@ -41,7 +41,7 @@ class _ListScreenState extends State<ListScreen> {
       posicion: "Delantero",
       edad: 26,
       club: "Atlético Madrid",
-      imagen: "assets/julian.jpg",
+      imagen: "assets/julian.webp",
     ),
 
     Jugador(
@@ -51,7 +51,7 @@ class _ListScreenState extends State<ListScreen> {
       posicion: "Mediocampista",
       edad: 25,
       club: "Chelsea",
-      imagen: "assets/enzo.jpg",
+      imagen: "assets/enzo.webp",
     ),
 
     Jugador(
@@ -60,48 +60,48 @@ class _ListScreenState extends State<ListScreen> {
       dorsal: 7,
       posicion: "Mediocampista",
       edad: 32,
-      club: "Atlético Madrid",
-      imagen: "assets/depaul.jpg",
+      club: "Inter Miami",
+      imagen: "assets/depaul.webp",
     ),
 
     Jugador(
       nombre: "Cristian Romero",
       nombreCompleto: "Cristian Romero",
       dorsal: 13,
-      posicion: "Defensor",
+      posicion: "Defensa Central",
       edad: 28,
       club: "Tottenham",
-      imagen: "assets/romero.jpg",
+      imagen: "assets/romero.webp",
     ),
 
     Jugador(
       nombre: "Nicolás Otamendi",
       nombreCompleto: "Nicolás Otamendi",
       dorsal: 19,
-      posicion: "Defensor",
+      posicion: "Defensa Central",
       edad: 38,
-      club: "Benfica",
-      imagen: "assets/otamendi.jpg",
+      club: "River Plate",
+      imagen: "assets/otamendi.webp",
     ),
 
     Jugador(
       nombre: "Nicolás Tagliafico",
       nombreCompleto: "Nicolás Tagliafico",
       dorsal: 3,
-      posicion: "Defensor",
+      posicion: "Lateral Izquierdo",
       edad: 34,
       club: "Lyon",
-      imagen: "assets/tagliafico.jpg",
+      imagen: "assets/tagliafico.webp",
     ),
 
     Jugador(
       nombre: "Nahuel Molina",
       nombreCompleto: "Nahuel Molina",
       dorsal: 16,
-      posicion: "Defensor",
+      posicion: "Lateral Derecho",
       edad: 28,
       club: "Atlético Madrid",
-      imagen: "assets/molina.jpg",
+      imagen: "assets/molina.webp",
     ),
 
     Jugador(
@@ -111,17 +111,17 @@ class _ListScreenState extends State<ListScreen> {
       posicion: "Mediocampista",
       edad: 27,
       club: "Liverpool",
-      imagen: "assets/macallister.jpg",
+      imagen: "assets/macallister.webp",
     ),
 
     Jugador(
       nombre: "Nicolás González",
       nombreCompleto: "Nicolás González",
       dorsal: 15,
-      posicion: "Delantero",
+      posicion: "Extremo izquierdo",
       edad: 28,
-      club: "Juventus",
-      imagen: "assets/gonzalez.jpg",
+      club: "Atlético de Madrid",
+      imagen: "assets/gonzalez.webp",
     ),
 
   ];

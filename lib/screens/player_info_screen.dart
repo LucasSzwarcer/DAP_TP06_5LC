@@ -31,7 +31,7 @@ class PlayerInfoScreen extends StatelessWidget {
 
             children: [
 
-              Image.asset(
+              Image.asset( 
                 jugador.imagen,
                 height: 250,
               ),
