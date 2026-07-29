@@ -1,11 +1,11 @@
 class Jugador {
-  final String nombre;
-  final String nombreCompleto;
-  final int dorsal;
-  final String posicion;
-  final int edad;
-  final String club;
-  final String imagen;
+  String nombre;
+  String nombreCompleto;
+  int dorsal;
+  String posicion;
+  int edad;
+  String club;
+  String imagen;
 
   Jugador({
     required this.nombre,

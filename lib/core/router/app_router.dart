@@ -2,6 +2,7 @@ import 'package:go_router/go_router.dart';
 
 import 'package:tp06_dap_szwarcer_5lc/screens/login_screen.dart';
 import 'package:tp06_dap_szwarcer_5lc/screens/list_screen.dart';
+import 'package:tp06_dap_szwarcer_5lc/screens/player_form_screen.dart';
 
 final appRouter = GoRouter(
 
@@ -20,6 +21,13 @@ final appRouter = GoRouter(
       path: '/list',
       builder: (context, state) {
         return const ListScreen();
+      },
+    ),
+
+    GoRoute(
+      path: '/form',
+      builder: (context, state) {
+        return const PlayerFormScreen();
       },
     ),
 
