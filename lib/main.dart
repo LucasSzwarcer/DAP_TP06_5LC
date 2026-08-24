@@ -1,47 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:tp06_dap_szwarcer_5lc/core/router/app_router.dart';
 import 'package:tp06_dap_szwarcer_5lc/entites/player.dart';
+import 'package:tp06_dap_szwarcer_5lc/providers/auth_provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => AuthProvider(),
+      child: const MyApp(),
+    ),
+  );
 }
-
-class User {
-  final String name;
-  final String email;
-  final String password;
-
-  User({
-    required this.name,
-    required this.email,
-    required this.password,
-  });
-}
-
-final List<User> users = [
-  User(
-    name: 'Amelia Pope',
-    email: 'ameliapope@yahoo.com',
-    password: 'popenew1029',
-  ),
-  User(
-    name: 'Andy Yoder',
-    email: 'andyyoder@gmail.com',
-    password: 'YoderA567',
-  ),
-  User(
-    name: 'Messi',
-    email: 'messi@hotmail.com',
-    password: 'MessiGoat01',
-  ),
-  User(
-    name: 'Ferran Torres',
-    email: 'ferran@gmail.com',
-    password: 'GOOOOL',
-  ),
-];
-
-String currentUserName = '';
 
 final List<Jugador> jugadores = [
   Jugador(

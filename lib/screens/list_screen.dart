@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:tp06_dap_szwarcer_5lc/main.dart';
+import 'package:tp06_dap_szwarcer_5lc/providers/auth_provider.dart';
 import 'package:tp06_dap_szwarcer_5lc/screens/player_form_screen.dart';
 import 'package:tp06_dap_szwarcer_5lc/screens/player_info_screen.dart';
 
@@ -13,6 +15,8 @@ class ListScreen extends StatefulWidget {
 class _ListScreenState extends State<ListScreen> {
   @override
   Widget build(BuildContext context) {
+    final auth = Provider.of<AuthProvider>(context);
+
     return Scaffold(
       appBar: AppBar(
         title: Row(
@@ -50,7 +54,7 @@ class _ListScreenState extends State<ListScreen> {
           const SizedBox(height: 20),
 
           Text(
-            "Bienvenido $currentUserName",
+            "Bienvenido ${auth.currentUserName}",
             style: const TextStyle(
               fontSize: 22,
               fontWeight: FontWeight.bold,
