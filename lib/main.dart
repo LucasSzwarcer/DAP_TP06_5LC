@@ -1,119 +1,24 @@
-import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
-import 'package:tp06_dap_szwarcer_5lc/core/router/app_router.dart';
-import 'package:tp06_dap_szwarcer_5lc/entites/player.dart';
-import 'package:tp06_dap_szwarcer_5lc/providers/auth_provider.dart';
 
-void main() {
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:firebase_core/firebase_core.dart';
+
+import 'package:tp06_dap_szwarcer_5lc/core/router/app_router.dart';
+import 'package:tp06_dap_szwarcer_5lc/firebase_options.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+
   runApp(
-    ChangeNotifierProvider(
-      create: (_) => AuthProvider(),
-      child: const MyApp(),
+    const ProviderScope(
+      child: MyApp(),
     ),
   );
 }
-
-final List<Jugador> jugadores = [
-  Jugador(
-    nombre: "Messi",
-    nombreCompleto: "Lionel Andrés Messi",
-    dorsal: 10,
-    posicion: "Extremo Derecho",
-    edad: 39,
-    club: "Inter Miami",
-    imagen: "assets/messi.webp",
-  ),
-  Jugador(
-    nombre: "Dibu Martínez",
-    nombreCompleto: "Emiliano Martínez",
-    dorsal: 23,
-    posicion: "Arquero",
-    edad: 33,
-    club: "Aston Villa",
-    imagen: "assets/dibu.webp",
-  ),
-  Jugador(
-    nombre: "Julián Álvarez",
-    nombreCompleto: "Julián Álvarez",
-    dorsal: 9,
-    posicion: "Delantero",
-    edad: 26,
-    club: "Atlético Madrid",
-    imagen: "assets/julian.webp",
-  ),
-  Jugador(
-    nombre: "Enzo Fernández",
-    nombreCompleto: "Enzo Fernández",
-    dorsal: 8,
-    posicion: "Mediocampista",
-    edad: 25,
-    club: "Chelsea",
-    imagen: "assets/enzo.webp",
-  ),
-  Jugador(
-    nombre: "Rodrigo De Paul",
-    nombreCompleto: "Rodrigo De Paul",
-    dorsal: 7,
-    posicion: "Mediocampista",
-    edad: 32,
-    club: "Inter Miami",
-    imagen: "assets/depaul.webp",
-  ),
-  Jugador(
-    nombre: "Cristian Romero",
-    nombreCompleto: "Cristian Romero",
-    dorsal: 13,
-    posicion: "Defensa Central",
-    edad: 28,
-    club: "Tottenham",
-    imagen: "assets/romero.webp",
-  ),
-  Jugador(
-    nombre: "Nicolás Otamendi",
-    nombreCompleto: "Nicolás Otamendi",
-    dorsal: 19,
-    posicion: "Defensa Central",
-    edad: 38,
-    club: "River Plate",
-    imagen: "assets/otamendi.webp",
-  ),
-  Jugador(
-    nombre: "Nicolás Tagliafico",
-    nombreCompleto: "Nicolás Tagliafico",
-    dorsal: 3,
-    posicion: "Lateral Izquierdo",
-    edad: 34,
-    club: "Lyon",
-    imagen: "assets/tagliafico.webp",
-  ),
-  Jugador(
-    nombre: "Nahuel Molina",
-    nombreCompleto: "Nahuel Molina",
-    dorsal: 16,
-    posicion: "Lateral Derecho",
-    edad: 28,
-    club: "Atlético Madrid",
-    imagen: "assets/molina.webp",
-  ),
-  Jugador(
-    nombre: "Alexis Mac Allister",
-    nombreCompleto: "Alexis Mac Allister",
-    dorsal: 20,
-    posicion: "Mediocampista",
-    edad: 27,
-    club: "Liverpool",
-    imagen: "assets/macallister.webp",
-  ),
-  Jugador(
-    nombre: "Nicolás González",
-    nombreCompleto: "Nicolás González",
-    dorsal: 15,
-    posicion: "Extremo izquierdo",
-    edad: 28,
-    club: "Atlético de Madrid",
-    imagen: "assets/gonzalez.webp",
-  ),
-];
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074754724335",
+    "project_id": "seleccionargentina-d5dde",
+    "storage_bucket": "seleccionargentina-d5dde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074754724335:android:13ee58502f758add40561a",
+        "android_client_info": {
+          "package_name": "com.example.tp06_dap_szwarcer_5lc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtfVybj-1ZWmmjTp0nD3UX6O-zzFsmt2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
